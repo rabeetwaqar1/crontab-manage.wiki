@@ -12,7 +12,7 @@ Welcome to the crontab-manage wiki!
 **Configuration**
 
 
-# Note
+# note
 **Cron watcher which will be deployed to servers is written in php and will expect `PHP` and `CURL` to be installed on servers**
 
 
@@ -21,7 +21,7 @@ $ `npm install`
 $ `npm install -g pm2`  
 $ `apt install ansible`
 
-# generate SSH-KEY
+# generate ssh-key
 Generate ssh-key which will be placed to servers for accessing
   
 $ `ssh-keygen`
