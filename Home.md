@@ -8,6 +8,9 @@ Welcome to the crontab-manage wiki!
 * ansible playbooks, scripts and data are present inside controllers folder with respect to the controllers name
 * views are present at root folder
 * public folder is present at the root folder
+* after deployment your scripts and text file will be present inside /opt folder at server
+* your logs will be written on /var/log folder for ubuntu and /etc/httpd/logs
+* make your ansible hosts file written which will be present inside /etc/ansible/hosts
 
 **Configuration**
 
